@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NETRA - Robot Mission Control</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <!-- Left Logo & Title -->
+    <div class="brand">
+      <div class="logo-box">N</div>
+      <div class="brand-text">
+        <h1>NETRA</h1>
+        <span>ROBOT MISSION CONTROL</span>
+      </div>
+    </div>
+
+    <!-- Navigation Links -->
+    <nav class="nav-links">
+      <a href="#dashboard" class="active">Dashboard</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#telemetry">Telemetry</a>
+      <a href="#alerts">Alerts</a>
+    </nav>
+
+    <!-- Right Status, Clock & Action Button -->
+    <div class="nav-actions">
+      <div class="status">
+        <span class="status-dot"></span>
+        <span class="status-text">SYSTEM<br>ONLINE</span>
+      </div>
+      <div id="live-clock" class="clock">19:56:54</div>
+      <button id="dispatch-btn" class="dispatch-btn">+ Dispatch Mission</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Add dashboard panels here -->
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
